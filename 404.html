@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Thiago Nogueira Borborema 80302 -->
+
+    <title>404 - Page Not Found | Thiago Nogueira</title>
+    <meta name="description" content="Sorry, the page you are looking for doesn't exist.">
+
+        <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="assets/img/favicons/android-chrome-192x192.png">
+    <link rel="manifest" href="assets/img/favicons/site.webmanifest">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-family: 'Outfit', sans-serif;
+            background-color: #101713;
+            background-image: url('assets/img/background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #D8E5DC;
+            padding: 24px;
+        }
+
+        .panel {
+            background-color: rgba(24, 59, 43, 0.92);
+            border: 1px solid rgba(184, 155, 94, 0.35);
+            border-radius: 16px;
+            padding: 40px 32px;
+            max-width: 520px;
+            width: 100%;
+            box-shadow: 0 0 40px rgba(0, 230, 118, 0.12);
+        }
+
+        .logo {
+            display: inline-block;
+            margin-bottom: 28px;
+        }
+
+        .logo img {
+            height: 56px;
+            width: auto;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(72px, 15vw, 110px);
+            font-weight: 600;
+            color: #B89B5E;
+            line-height: 1;
+            margin-bottom: 10px;
+            text-shadow: 0 0 24px rgba(184, 155, 94, 0.4);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(22px, 4vw, 30px);
+            font-weight: 500;
+            color: #FFFFFF;
+            margin-bottom: 14px;
+        }
+
+        p {
+            font-size: 1.05rem;
+            line-height: 1.6;
+            color: #D8E5DC;
+            margin-bottom: 28px;
+        }
+
+        a.btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            background: #B89B5E;
+            color: #101713;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 0 14px rgba(184, 155, 94, 0.5), 0 0 28px rgba(0, 230, 118, 0.2);
+            transition: background 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+        }
+
+        a.btn:hover {
+            background: #c9ad6a;
+            box-shadow: 0 0 20px rgba(184, 155, 94, 0.75), 0 0 40px rgba(0, 230, 118, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="panel">
+    
+        <main>
+            <h1>404</h1>
+            <h2>Page Not Found</h2>
+            <p>Sorry, the page you are looking for doesn't exist or has been moved.</p>
+            <a class="btn" href="index.html">Back to Home</a>
+        </main>
+    </div>
+</body>
+</html>
